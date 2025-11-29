@@ -1,0 +1,90 @@
+import { Product } from './types';
+
+export const INITIAL_PRODUCTS: Product[] = [
+  {
+    id: '1',
+    title: 'Echo Dot (5th Gen) | Smart speaker with Alexa | Charcoal',
+    description: 'Our best sounding Echo Dot yet – Enjoy an improved audio experience compared to any previous Echo Dot with Alexa for clearer vocals, deeper bass and vibrant sound in any room.',
+    price: 49.99,
+    category: 'Electronics',
+    rating: 4.7,
+    reviewCount: 12453,
+    isPrime: true,
+  },
+  {
+    id: '2',
+    title: 'Men\'s Cotton Casual T-Shirt - Pack of 3',
+    description: 'Soft, breathable cotton t-shirts perfect for everyday wear. Features a classic crew neck and short sleeves. Machine washable and durable.',
+    price: 24.99,
+    category: 'Clothing',
+    rating: 4.3,
+    reviewCount: 890,
+    isPrime: true,
+  },
+  {
+    id: '3',
+    title: 'Stainless Steel Chef Knife - 8 Inch',
+    description: 'High-carbon stainless steel blade ensuring long-lasting edge retention. Ergonomic handle for comfort and control during extended use.',
+    price: 35.50,
+    category: 'Home & Kitchen',
+    rating: 4.8,
+    reviewCount: 3201,
+    isPrime: false,
+  },
+  {
+    id: '4',
+    title: 'Wireless Noise Cancelling Headphones',
+    description: 'Industry-leading noise canceling with Dual Noise Sensor technology. Up to 30-hour battery life with quick charging. Multipoint connection for two devices.',
+    price: 298.00,
+    category: 'Electronics',
+    rating: 4.6,
+    reviewCount: 542,
+    isPrime: true,
+  },
+  {
+    id: '5',
+    title: 'Organic Green Tea Sampler Pack',
+    description: 'A variety of 100% organic green tea blends. Rich in antioxidants and naturally caffeinated. Sourced from sustainable tea gardens.',
+    price: 15.99,
+    category: 'Grocery',
+    rating: 4.9,
+    reviewCount: 210,
+    isPrime: true,
+  },
+  {
+    id: '6',
+    title: 'Ergonomic Office Chair with Lumbar Support',
+    description: 'Breathable mesh back, thick padded seat, and adjustable lumbar support. 360-degree swivel and smooth-rolling casters for mobility.',
+    price: 129.99,
+    category: 'Office',
+    rating: 4.2,
+    reviewCount: 4450,
+    isPrime: false,
+  },
+  {
+    id: '7',
+    title: '4K Ultra HD Smart TV - 55 Inch',
+    description: 'Experience crystal clear colors and stunning detail with 4K UHD resolution. Built-in streaming apps and voice control remote included.',
+    price: 349.99,
+    category: 'Electronics',
+    rating: 4.5,
+    reviewCount: 1800,
+    isPrime: true,
+  },
+  {
+    id: '8',
+    title: 'Running Shoes - Lightweight & Breathable',
+    description: 'Designed for performance with a cushioned midsole and durable rubber outsole. Mesh upper allows for maximum airflow.',
+    price: 59.95,
+    category: 'Clothing',
+    rating: 4.4,
+    reviewCount: 1120,
+    isPrime: true,
+  }
+];
+
+export const MOCK_REVIEWS = [
+  { user: "Alex D.", rating: 5, comment: "Absolutely fantastic value for the price. Highly recommended!" },
+  { user: "Sarah M.", rating: 4, comment: "Good quality, but shipping was a bit slow." },
+  { user: "J. Doe", rating: 5, comment: "Exceeded my expectations. Will buy again." }
+];
